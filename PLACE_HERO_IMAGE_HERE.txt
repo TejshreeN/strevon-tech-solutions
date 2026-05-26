@@ -1,0 +1,7 @@
+Place your hero.webp image here.
+
+Generate it using the 3D prompt from the STREVON brief:
+- Tool: Midjourney v6
+- Remove background: remove.bg
+- Compress: Squoosh (target < 2MB, WebP format)
+- Filename: hero.webp
